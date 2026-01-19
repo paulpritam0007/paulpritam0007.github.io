@@ -258,7 +258,9 @@
                 card.style.transform = 'perspective(1000px) rotateX(0) rotateY(0) translateY(0)';
             });
         });
-
+theme: jekyll-theme-minimal
+title: Octocat's homepage
+description: Bookmark this to keep an eye on my project updates!
         document.querySelector('.cta-button').addEventListener('click', function() {
             document.querySelector('#projects').scrollIntoView({ behavior: 'smooth' });
         });
